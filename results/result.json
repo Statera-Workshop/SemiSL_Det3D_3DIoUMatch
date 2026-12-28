@@ -1,0 +1,17 @@
+{
+ "name": "semi3d_iou_match",
+ "group": "P4_SEMI3D",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the 10 % supervised reference",
+ "metric": "val mAP (3 classes, centre distance < 1 m)",
+ "value": 0.5525,
+ "chance": 0.6238,
+ "first10_loss": 2.48941,
+ "last10_loss": 0.61925,
+ "gpu_h": 0.166,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 20:55",
+ "notes": "3DIoUMatch (Wang et al. 2021): pseudo boxes filtered by class score and by a predicted localisation quality, the lower half by quality dropped. Workshop: quality = exp(-centre error) instead of 3D IoU; class AP [0.795, 0.451, 0.411], reference [0.84, 0.567, 0.465]; 300 labelled / 2700 unlabelled scans, 12000 steps, 214898 pseudo boxes; peak VRAM 2.4 GiB; seed 777"
+}
